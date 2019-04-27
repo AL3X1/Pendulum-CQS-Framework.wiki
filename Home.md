@@ -5,4 +5,3 @@ Pendulum-CQS - it's a framework, which allow fast CQS pattern implementation to 
 
 ### Requirements
 .NET Core SDK 2.2+
-

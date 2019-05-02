@@ -6,12 +6,12 @@ You don't need to create own repositories for each db table. You can use one rep
 First, you need to provide your DbContext via container initializing.
 
 ```c#
-        container.Populate<ExampleDbContext>(typeof(Startup).Assembly);
+container.Populate<ExampleDbContext>(typeof(Startup).Assembly);
 ```
 
 Also, you can configure scope, default is 
 ```c#
-        container.Populate<ExampleDbContext>(typeof(Startup).Assembly, ServiceLifetime.Scoped);
+container.Populate<ExampleDbContext>(typeof(Startup).Assembly, ServiceLifetime.Scoped);
 ```
 
 Then you need to create entity. For example, let's create entity Gun.
